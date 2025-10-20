@@ -1,0 +1,43 @@
+body {
+  min-height: 100vh;
+  margin: 50;
+  font-family: Sans-Serif;
+}
+.card {
+  max-width: 480px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  border-left: 6px solid #cc0000;
+}
+h1 {
+  color: #cc0000;
+  text-align: center;
+}
+p, label {
+    color: #222;
+    text-align: center;
+}
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+input[type="text"], input[type="email"], select, textarea {
+  width: 100%
+}
+input[type="submit"] {
+  background-color: #cc0000; 
+  color: #fff;
+  padding: 0.5rem;
+  border: none;
+}
+input[type="submit"]:hover {
+  background-color: #a80000;
+}
+fieldset:last-of-type {
+  margin-bottom: 0;
+}
+footer {
+  text-align: center;
+}
